@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Minha apresentação pessoal</title>
+</head>
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        text-decoration: none;
+        color: white;
+        font-family: "BBH Sans Bogle", sans-serif;
+        
+    }
+
+    body{
+        background-color: black;
+        color: aliceblue;
+        border-bottom: 10px;
+    }
+
+    nav{
+        display: flex;
+        justify-content: flex-end;
+        background-color: rgb(15, 14, 15);
+        color: white;
+    }
+
+    nav ul li {
+        font-family: "Roboto", sans-serif;
+        display:inline-flex;
+        list-style: none;
+        padding: 10px;
+    }
+
+    .Yuri{
+        position:absolute;
+        top: 0px;
+        padding: 0 30px;
+    }
+
+    div img{
+        width: 300px;
+        display: flex;
+        margin: auto;  
+        border: 1px solid #fff; 
+        border-radius: 50%;
+    }
+
+    .texto-apresentação{
+        text-align: center;
+        padding: 10px;
+    }
+
+    .botões{
+        transform: scale(1.9);
+        display: flex;
+        justify-content: center;
+        padding: 10px ;
+        gap: 15px;
+
+    }
+
+    .botões button{
+        background: transparent;
+        border: 1px solid #fff;
+        padding: 5px;
+        border-radius: 50px;
+        font-size: 10px;
+        transition: 0.1s ease-in-out;
+
+    }
+    .botões button:hover{
+        background: blue;
+        transform: scale(1.2);
+    }
+</style>
+<body>
+    <nav class="navegação">
+       <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre.html">Sobre</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projetos.html">Projetos</a></li>
+        <li><a href="certificados.html">Certificados</a></li>
+        <li><a href="contatos.html">Contatos</a></li>
+       </ul>
+    </nav>
+    <div class="Yuri">
+        <h1>Yuri.dev</h1>
+    </div>
+    <div><img src="img/perfil.png" alt=""></div>
+    <main>
+        <div class="texto-apresentação">
+            <h1>Olá, eu sou Yuri</h1>
+            <h2>Desenvolvedor Full Stack</h2>
+        </div>
+        <div class="botões">
+            <button onclick="Projetos">Ver Projetos</button>
+            <button onclick="Contato">Contato</button>
+        </div>
+    </main>
+    
+
+
+    
+</body>
+</html>
